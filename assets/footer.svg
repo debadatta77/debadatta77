@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Footer - Always learning, building, and improving one project at a time">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05080D" />
+      <stop offset="50%" stop-color="#0A1622" />
+      <stop offset="100%" stop-color="#061616" />
+    </linearGradient>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <rect x="4" y="4" width="1192" height="122" rx="16" fill="url(#fBg)" stroke="#1E293B" stroke-width="1.4" />
+  <rect x="4" y="123" width="1192" height="3" rx="1.5" fill="url(#fLine)" />
+
+  <circle cx="48" cy="48" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="64" y="53" fill="#F8FAFC" font-size="18" font-weight="700" class="sans">
+    Always learning, building, and improving — one project at a time.
+  </text>
+
+  <text x="64" y="84" fill="#94A3B8" font-size="13.5" class="mono">
+    debadattaparida007@gmail.com  •  github.com/debadatta77  •  Odisha, India
+  </text>
+
+  <!-- Right animated pulse signal -->
+  <g transform="translate(1010, 42)">
+    <rect x="0" y="0" width="150" height="44" rx="10" fill="#0B1924" stroke="#164E63" />
+    <circle cx="22" cy="22" r="4" fill="#22D3EE">
+      <animate attributeName="r" values="3;5.5;3" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="26.5" fill="#67E8F9" font-size="12" font-weight="700" class="mono">OPEN TO COLLAB</text>
+  </g>
+</svg>

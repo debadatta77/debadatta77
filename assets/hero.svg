@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Debadatta Parida - Aspiring Full-Stack Developer and MERN Stack Enthusiast">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080D" />
+      <stop offset="55%" stop-color="#0A131E" />
+      <stop offset="100%" stop-color="#061618" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="78%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#0891B2" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#05080D" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="18%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#05080D" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#10B981" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="60%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="1192" height="352" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .pulse { animation: pulseAnim 2.4s ease-in-out infinite; }
+    .blink { animation: blinkAnim 1.1s steps(2, start) infinite; }
+    .floatSlow { animation: floatAnim 5s ease-in-out infinite; }
+    .dashFlow { stroke-dasharray: 6 6; animation: dashAnim 1.8s linear infinite; }
+    .dashFlowReverse { stroke-dasharray: 6 6; animation: dashAnimRev 2.2s linear infinite; }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    @keyframes blinkAnim {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatAnim {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes dashAnim {
+      to { stroke-dashoffset: -24; }
+    }
+    @keyframes dashAnimRev {
+      to { stroke-dashoffset: 24; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="4" y="4" width="1192" height="352" rx="18" fill="url(#bgGrad)" />
+    <rect x="4" y="4" width="1192" height="352" rx="18" fill="url(#grid)" />
+    <rect x="4" y="4" width="1192" height="352" rx="18" fill="url(#glowCyan)" />
+    <rect x="4" y="4" width="1192" height="352" rx="18" fill="url(#glowEmerald)" />
+    <rect x="4" y="4" width="1192" height="2.5" fill="url(#accentLine)" />
+  </g>
+
+  <rect x="4" y="4" width="1192" height="352" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Left Content -->
+  <!-- Status Pill -->
+  <g transform="translate(52, 42)">
+    <rect x="0" y="0" width="290" height="30" rx="15" fill="#0B1924" stroke="#164E63" stroke-width="1" />
+    <circle cx="18" cy="15" r="4.5" fill="#10B981" class="pulse" />
+    <text x="32" y="19.5" fill="#A7F3D0" font-size="12.5" font-weight="600" class="mono">OPEN TO FULL-STACK ROLES • 2027</text>
+  </g>
+
+  <!-- Greeting & Name -->
+  <text x="52" y="112" fill="#22D3EE" font-size="16" font-weight="600" letter-spacing="1.4" class="mono">~/debadatta77 $ whoami</text>
+  <text x="52" y="170" fill="url(#nameGrad)" font-size="52" font-weight="800" letter-spacing="-0.8" class="sans">Debadatta Parida</text>
+
+  <!-- Role Subtitle -->
+  <text x="52" y="206" fill="#94A3B8" font-size="19" font-weight="500" class="sans">
+    Aspiring Full-Stack Developer <tspan fill="#22D3EE" font-weight="700">|</tspan> MERN Stack &amp; Cloud Enthusiast
+  </text>
+
+  <!-- Bio Lines -->
+  <text x="52" y="244" fill="#CBD5E1" font-size="14.5" class="sans">
+    B.Tech CSE student building scalable web apps, REST APIs, auth systems &amp; real-time platforms.
+  </text>
+
+  <!-- Info Chips -->
+  <g transform="translate(52, 274)">
+    <rect x="0" y="0" width="144" height="34" rx="8" fill="#0D1622" stroke="#1E293B" stroke-width="1" />
+    <circle cx="16" cy="17" r="3.5" fill="#22D3EE" />
+    <text x="28" y="21.5" fill="#E2E8F0" font-size="12.5" font-weight="500" class="sans">Odisha, India</text>
+
+    <rect x="156" y="0" width="168" height="34" rx="8" fill="#0D1622" stroke="#1E293B" stroke-width="1" />
+    <circle cx="172" cy="17" r="3.5" fill="#10B981" />
+    <text x="184" y="21.5" fill="#E2E8F0" font-size="12.5" font-weight="500" class="sans">B.Tech CSE (2027)</text>
+
+    <rect x="336" y="0" width="218" height="34" rx="8" fill="#0D1622" stroke="#1E293B" stroke-width="1" />
+    <circle cx="352" cy="17" r="3.5" fill="#38BDF8" />
+    <text x="364" y="21.5" fill="#E2E8F0" font-size="12.5" font-weight="500" class="sans">MERN • Docker • AWS</text>
+  </g>
+
+  <!-- Right Side: Live Architecture & Terminal Visual -->
+  <g transform="translate(716, 40)">
+    <!-- Terminal Window -->
+    <rect x="0" y="0" width="432" height="278" rx="12" fill="#070D14" stroke="#1E293B" stroke-width="1.4" />
+    <!-- Titlebar -->
+    <rect x="0" y="0" width="432" height="32" rx="12" fill="#0D1623" />
+    <rect x="0" y="20" width="432" height="12" fill="#0D1623" />
+    <line x1="0" y1="32" x2="432" y2="32" stroke="#1E293B" stroke-width="1" />
+    <circle cx="18" cy="16" r="5" fill="#EF4444" opacity="0.85" />
+    <circle cx="35" cy="16" r="5" fill="#F59E0B" opacity="0.85" />
+    <circle cx="52" cy="16" r="5" fill="#10B981" opacity="0.85" />
+    <text x="150" y="20" fill="#64748B" font-size="11.5" class="mono">fullstack-runtime.ts</text>
+
+    <!-- Code Snippet -->
+    <text x="18" y="58" fill="#64748B" font-size="12.5" class="mono">01</text>
+    <text x="44" y="58" fill="#22D3EE" font-size="12.5" class="mono">const <tspan fill="#F8FAFC">developer</tspan> = {</text>
+
+    <text x="18" y="80" fill="#64748B" font-size="12.5" class="mono">02</text>
+    <text x="58" y="80" fill="#94A3B8" font-size="12.5" class="mono">stack: <tspan fill="#34D399">["MongoDB", "Express", "React", "Node"]</tspan>,</text>
+
+    <text x="18" y="102" fill="#64748B" font-size="12.5" class="mono">03</text>
+    <text x="58" y="102" fill="#94A3B8" font-size="12.5" class="mono">learning: <tspan fill="#67E8F9">["System Design", "Docker", "K8s"]</tspan>,</text>
+
+    <text x="18" y="124" fill="#64748B" font-size="12.5" class="mono">04</text>
+    <text x="58" y="124" fill="#94A3B8" font-size="12.5" class="mono">focus: <tspan fill="#FDE68A">"Scalable APIs &amp; Clean UI"</tspan>,</text>
+
+    <text x="18" y="146" fill="#64748B" font-size="12.5" class="mono">05</text>
+    <text x="44" y="146" fill="#F8FAFC" font-size="12.5" class="mono">};</text>
+
+    <!-- Architecture Diagram inside Terminal -->
+    <line x1="18" y1="166" x2="414" y2="166" stroke="#1E293B" stroke-width="1" />
+    <text x="18" y="186" fill="#64748B" font-size="11" font-weight="600" class="mono">LIVE REQUEST PIPELINE</text>
+
+    <!-- Nodes -->
+    <g transform="translate(22, 200)">
+      <!-- React Node -->
+      <rect x="0" y="0" width="96" height="52" rx="8" fill="#0B1926" stroke="#22D3EE" stroke-width="1.2" />
+      <text x="48" y="22" text-anchor="middle" fill="#67E8F9" font-size="12" font-weight="700" class="mono">React UI</text>
+      <text x="48" y="39" text-anchor="middle" fill="#64748B" font-size="10.5" class="mono">Tailwind</text>
+
+      <!-- Connector 1 -->
+      <line x1="96" y1="26" x2="146" y2="26" stroke="#22D3EE" stroke-width="1.6" class="dashFlow" />
+      <circle cx="121" cy="26" r="3" fill="#22D3EE">
+        <animate attributeName="cx" values="98;144;98" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Node/Express API -->
+      <rect x="146" y="0" width="102" height="52" rx="8" fill="#0A1E1C" stroke="#10B981" stroke-width="1.2" />
+      <text x="197" y="22" text-anchor="middle" fill="#34D399" font-size="12" font-weight="700" class="mono">Node API</text>
+      <text x="197" y="39" text-anchor="middle" fill="#64748B" font-size="10.5" class="mono">JWT + REST</text>
+
+      <!-- Connector 2 -->
+      <line x1="248" y1="26" x2="296" y2="26" stroke="#10B981" stroke-width="1.6" class="dashFlowReverse" />
+      <circle cx="272" cy="26" r="3" fill="#10B981">
+        <animate attributeName="cx" values="250;294;250" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- MongoDB -->
+      <rect x="296" y="0" width="92" height="52" rx="8" fill="#0D1824" stroke="#38BDF8" stroke-width="1.2" />
+      <text x="342" y="22" text-anchor="middle" fill="#93C5FD" font-size="12" font-weight="700" class="mono">MongoDB</text>
+      <text x="342" y="39" text-anchor="middle" fill="#64748B" font-size="10.5" class="mono">Atlas / SQL</text>
+    </g>
+
+    <!-- Blinking prompt cursor -->
+    <text x="18" y="269" fill="#10B981" font-size="11.5" class="mono">&gt; status: ready_to_build</text>
+    <rect x="184" y="259" width="7" height="12" fill="#22D3EE" class="blink" />
+  </g>
+</svg>

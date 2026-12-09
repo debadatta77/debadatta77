@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 54" width="220" height="54" role="img" aria-label="GitHub Profile">
+  <rect x="2" y="2" width="216" height="50" rx="12" fill="#0B131E" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.4" />
+  <circle cx="30" cy="27" r="11" fill="#162232" stroke="#22D3EE" stroke-width="1.4" />
+  <path d="M25 25 L22 27 L25 29 M35 25 L38 27 L35 29 M31 23 L29 31" fill="none" stroke="#67E8F9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="52" y="32" fill="#E2E8F0" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">@debadatta77</text>
+</svg>

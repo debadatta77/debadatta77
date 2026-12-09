@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 54" width="260" height="54" role="img" aria-label="View Portfolio">
+  <defs>
+    <linearGradient id="pGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="pShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="2 0" dur="3.2s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="256" height="50" rx="12" fill="url(#pGrad)" />
+  <rect x="2" y="2" width="256" height="50" rx="12" fill="url(#pShimmer)" />
+  <rect x="3" y="3" width="254" height="48" rx="11" fill="none" stroke="#67E8F9" stroke-opacity="0.45" stroke-width="1.2" />
+  <!-- Globe / Spark icon -->
+  <circle cx="34" cy="27" r="10" fill="none" stroke="#042F2E" stroke-width="2" />
+  <ellipse cx="34" cy="27" rx="4.5" ry="10" fill="none" stroke="#042F2E" stroke-width="1.6" />
+  <line x1="24" y1="27" x2="44" y2="27" stroke="#042F2E" stroke-width="1.6" />
+  <text x="56" y="32" fill="#03191E" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.3">Explore Portfolio</text>
+  <path d="M224 27 L234 27 M230 22 L235 27 L230 32" fill="none" stroke="#03191E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
