@@ -1,114 +1,69 @@
-# Hi, I'm Debadatta Parida 👋
+<div align="center">
 
-## Aspiring Full-Stack Developer | MERN Stack Enthusiast
+<img src="assets/hero.svg" width="100%" alt="Debadatta Parida — Aspiring Full-Stack Developer | MERN Stack & Cloud Enthusiast" />
 
-I am a B.Tech Computer Science student passionate about building scalable web applications and solving real-world problems through technology. I have hands-on experience in MERN Stack development, REST APIs, authentication systems, cloud fundamentals, and modern software engineering practices.
+<br/><br/>
 
-## 🚀 About Me
+<!-- Quick Action Buttons (Replace Portfolio URL when live) -->
+<a href="https://github.com/debadatta77?tab=repositories"><!-- TODO: Replace with your live portfolio URL --><img src="assets/btn-portfolio.svg" height="46" alt="Explore Portfolio" /></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/debadatta-parida-4430a5276/"><img src="assets/btn-linkedin.svg" height="46" alt="Connect on LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/debadatta77"><img src="assets/btn-github.svg" height="46" alt="GitHub @debadatta77" /></a>
+&nbsp;&nbsp;
+<a href="mailto:debadattaparida007@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email Debadatta" /></a>
 
-* 🎓 B.Tech Computer Science & Engineering
-* 💻 Aspiring Full-Stack Developer
-* 🌱 Currently learning Tailwind CSS, System Design, Docker, and Kubernetes
-* 🔍 Interested in Software Engineering, Web Development, Cloud Technologies, and AI
-* 📍 Odisha, India
-* 🎯 Goal: Secure a Full-Stack Developer role before graduation in 2027
+<br/><br/>
 
-## 🛠️ Tech Stack
+<img src="assets/now-experience.svg" width="100%" alt="Current Focus, 2027 Goal, and Internship Experience at Tetra Trion Technologies and Next24tech" />
 
-### Frontend
+<br/><br/>
 
-* HTML5
-* CSS3
-* JavaScript (ES6+)
-* React.js
-* Tailwind CSS
+<!-- Featured Projects (Update href links with exact repository / live URLs) -->
+<a href="https://github.com/debadatta77?tab=repositories"><!-- TODO: Replace with Budget Buddy repo or live URL --><img src="assets/project-budget-buddy.svg" width="100%" alt="Budget Buddy — Smart Financial Management Platform (MERN, JWT, MongoDB Atlas, Render)" /></a>
 
-### Backend
+<br/>
 
-* Node.js
-* Express.js
+<a href="https://github.com/debadatta77?tab=repositories"><!-- TODO: Replace with Real-Time Chat App repo URL --><img src="assets/project-chat-app.svg" width="100%" alt="Real-Time Chat Application (React, Node.js, Express, MongoDB, Socket.io)" /></a>
 
-### Database
+<br/>
 
-* MongoDB
-* SQL
+<a href="https://github.com/debadatta77?tab=repositories"><!-- TODO: Replace with Portfolio repo or live URL --><img src="assets/project-portfolio.svg" width="100%" alt="Developer Portfolio Website (Responsive Design, Project Showcase, Resume Download)" /></a>
 
-### Tools & Technologies
+<br/><br/>
 
-* Git
-* GitHub
-* REST APIs
-* JWT Authentication
-* Docker
-* AWS Fundamentals
-* Postman
+<img src="assets/stack-certs.svg" width="100%" alt="Tech Stack (MERN, Tailwind, Docker, AWS, SQL) and Certifications" />
 
-## 💼 Experience
+<br/><br/>
 
-### MERN Stack Developer Intern
+<!-- Contribution Snake (Generated automatically by .github/workflows/snake.yml on push to debadatta77/debadatta77) -->
+<img src="https://raw.githubusercontent.com/debadatta77/debadatta77/output/snake.svg" width="100%" alt="GitHub Contribution Graph Snake Animation" />
 
-**Tetra Trion Technologies Pvt. Ltd.**
+<br/>
 
-* Developed and contributed to full-stack web applications using MongoDB, Express.js, React.js, and Node.js.
-* Worked on REST APIs, authentication systems, and database integration.
-* Collaborated on real-world industry projects following MVC architecture.
+<a href="mailto:debadattaparida007@gmail.com"><img src="assets/footer.svg" width="100%" alt="Always learning, building, and improving one project at a time." /></a>
 
-### Frontend Developer Intern
+</div>
 
-**Next24tech Technology and Services LLP**
+<br/>
 
-* Built responsive web interfaces using HTML, CSS, and JavaScript.
-* Improved UI/UX and cross-browser compatibility.
-* Worked on portfolio, e-commerce, and e-learning projects.
+<details>
+<summary><strong>📄 Interactive Profile Summary (Click to expand text overview for recruiters &amp; screen readers)</strong></summary>
 
-## 🚀 Featured Projects
+<br/>
 
-### 💰 Budget Buddy – Smart Financial Management Platform
+### About Debadatta Parida
+- **Degree:** B.Tech in Computer Science & Engineering (Graduating 2027)
+- **Location:** Odisha, India
+- **Target Role:** Full-Stack Developer (MERN Stack & Cloud)
+- **Experience:**
+  - **MERN Stack Developer Intern** — *Tetra Trion Technologies Pvt. Ltd.* (REST APIs, JWT auth, MongoDB/Express/React/Node, MVC architecture)
+  - **Frontend Developer Intern** — *Next24tech Technology and Services LLP* (Responsive UI/UX across portfolio, e-commerce, and e-learning projects)
+- **Certifications:**
+  - Prompt Engineering — *Coursera*
+  - AWS Cloud Technical Essentials — *AWS*
+  - Docker Fundamentals — *LearnKartS*
+  - Kubernetes Fundamentals — *LearnKartS*
+- **Contact:** [debadattaparida007@gmail.com](mailto:debadattaparida007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/debadatta-parida-4430a5276/) · [GitHub](https://github.com/debadatta77)
 
-* Full-stack MERN application
-* JWT Authentication
-* Expense Tracking & Budget Monitoring
-* Analytics Dashboard
-* MongoDB Atlas Integration
-* Deployed on Render
-
-### 💬 Real-Time Chat Application
-
-* React.js + Node.js + Express.js + MongoDB
-* Socket.io Integration
-* User Authentication
-* Real-Time Messaging
-* Modern Responsive UI
-
-### 🌐 Portfolio Website
-
-* Personal developer portfolio
-* Responsive Design
-* Project Showcase
-* Resume Download
-* Contact Section
-
-## 📜 Certifications
-
-* Prompt Engineering – Coursera
-* AWS Cloud Technical Essentials – AWS
-* Docker Fundamentals – LearnKartS
-* Kubernetes Fundamentals – LearnKartS
-
-## 📈 Current Focus
-
-* Data Structures & Algorithms
-* System Design Fundamentals
-* Full-Stack Development
-* Cloud & DevOps Basics
-* Interview Preparation
-
-## 📫 Connect With Me
-
-* LinkedIn: [https://www.linkedin.com/in/debadatta-parida-4430a5276/]
-* GitHub: [https://github.com/debadatta77]
-* Email: [debadattaparida007@gmail.com](mailto:debadattaparida007@gmail.com)
-
----
-
-⭐ Always learning, building, and improving one project at a time.
+</details>
