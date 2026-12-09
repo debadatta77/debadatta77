@@ -36,8 +36,8 @@
 
 <br/><br/>
 
-<!-- Contribution Snake (Generated automatically by .github/workflows/snake.yml on push to debadatta77/debadatta77) -->
-<img src="https://raw.githubusercontent.com/debadatta77/debadatta77/output/snake.svg" width="100%" alt="GitHub Contribution Graph Snake Animation" />
+<!-- Engineering Telemetry & Commit Spectrum (Self-contained animated SVG) -->
+<img src="assets/activity-pulse.svg" width="100%" alt="Developer Telemetry — Animated Signal Radar, Commit Spectrum, and System Status" />
 
 <br/>
 
