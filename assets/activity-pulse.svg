@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="Developer Telemetry - Animated Commit Spectrum and Engineering Radar">
+  <defs>
+    <linearGradient id="apBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05090F" />
+      <stop offset="55%" stop-color="#09131E" />
+      <stop offset="100%" stop-color="#061718" />
+    </linearGradient>
+
+    <linearGradient id="apTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="waveArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="apGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4" />
+    </pattern>
+
+    <clipPath id="apClip">
+      <rect x="4" y="4" width="1192" height="222" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sweepDash { stroke-dasharray: 8 6; animation: sweepMove 2.4s linear infinite; }
+    @keyframes sweepMove {
+      to { stroke-dashoffset: -28; }
+    }
+  </style>
+
+  <g clip-path="url(#apClip)">
+    <rect x="4" y="4" width="1192" height="222" rx="18" fill="url(#apBg)" />
+    <rect x="4" y="4" width="1192" height="222" rx="18" fill="url(#apGrid)" />
+    <rect x="4" y="4" width="1192" height="2.5" fill="url(#apTop)" />
+  </g>
+  <rect x="4" y="4" width="1192" height="222" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Left: Engineering Radar -->
+  <g transform="translate(34, 24)">
+    <text x="0" y="14" fill="#22D3EE" font-size="11.5" font-weight="700" letter-spacing="1.1" class="mono">SIGNAL RADAR</text>
+
+    <g transform="translate(88, 106)">
+      <!-- Concentric rings -->
+      <circle cx="0" cy="0" r="64" fill="#07111A" stroke="#164E63" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#1E293B" stroke-width="1" />
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1E293B" stroke-width="1" />
+      <line x1="-64" y1="0" x2="64" y2="0" stroke="#1E293B" stroke-width="0.9" />
+      <line x1="0" y1="-64" x2="0" y2="64" stroke="#1E293B" stroke-width="0.9" />
+
+      <!-- Rotating radar sweep -->
+      <g>
+        <path d="M 0 0 L 0 -62 A 62 62 0 0 1 54 -31 Z" fill="url(#radarSweep)" />
+        <line x1="0" y1="0" x2="0" y2="-62" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.85" />
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="5.5s" repeatCount="indefinite" />
+      </g>
+
+      <!-- Pulsing target blips -->
+      <circle cx="28" cy="-22" r="3.5" fill="#10B981">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="-34" cy="18" r="3.5" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.7s" begin="0.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="14" cy="36" r="3" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="1.9s" begin="0.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="4" fill="#67E8F9" />
+    </g>
+  </g>
+
+  <!-- Center: Code Velocity Equalizer + Heartbeat Wave -->
+  <g transform="translate(232, 24)">
+    <text x="0" y="14" fill="#34D399" font-size="11.5" font-weight="700" letter-spacing="1.1" class="mono">BUILD FREQUENCY &amp; COMMIT SPECTRUM</text>
+    <text x="536" y="14" fill="#64748B" font-size="11" class="mono">MERN • API • CLOUD</text>
+
+    <rect x="0" y="28" width="668" height="154" rx="12" fill="#070E16" stroke="#1E293B" stroke-width="1.1" />
+
+    <!-- Baseline -->
+    <line x1="20" y1="150" x2="648" y2="150" stroke="#1E293B" stroke-width="1" />
+
+    <!-- 24 Animated Activity Bars -->
+    <g transform="translate(26, 0)">
+      <rect x="0"   y="108" width="14" height="42" rx="3" fill="#0E4F5C" />
+      <rect x="26"  y="90"  width="14" height="60" rx="3" fill="#0E7490" />
+      <rect x="52"  y="102" width="14" height="48" rx="3" fill="#0E4F5C" />
+      <rect x="78"  y="76"  width="14" height="74" rx="3" fill="#0891B2">
+        <animate attributeName="height" values="62;82;62" dur="2.6s" repeatCount="indefinite" />
+        <animate attributeName="y" values="88;68;88" dur="2.6s" repeatCount="indefinite" />
+      </rect>
+      <rect x="104" y="96"  width="14" height="54" rx="3" fill="#0D9488" />
+      <rect x="130" y="64"  width="14" height="86" rx="3" fill="#10B981">
+        <animate attributeName="height" values="72;94;72" dur="3.0s" repeatCount="indefinite" />
+        <animate attributeName="y" values="78;56;78" dur="3.0s" repeatCount="indefinite" />
+      </rect>
+      <rect x="156" y="84"  width="14" height="66" rx="3" fill="#0E7490" />
+      <rect x="182" y="110" width="14" height="40" rx="3" fill="#0E4F5C" />
+      <rect x="208" y="72"  width="14" height="78" rx="3" fill="#22D3EE">
+        <animate attributeName="height" values="66;86;66" dur="2.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="84;64;84" dur="2.4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="234" y="92"  width="14" height="58" rx="3" fill="#0D9488" />
+      <rect x="260" y="58"  width="14" height="92" rx="3" fill="#34D399">
+        <animate attributeName="height" values="78;98;78" dur="2.8s" repeatCount="indefinite" />
+        <animate attributeName="y" values="72;52;72" dur="2.8s" repeatCount="indefinite" />
+      </rect>
+      <rect x="286" y="82"  width="14" height="68" rx="3" fill="#0891B2" />
+      <rect x="312" y="100" width="14" height="50" rx="3" fill="#0E4F5C" />
+      <rect x="338" y="68"  width="14" height="82" rx="3" fill="#10B981">
+        <animate attributeName="height" values="70;90;70" dur="2.5s" repeatCount="indefinite" />
+        <animate attributeName="y" values="80;60;80" dur="2.5s" repeatCount="indefinite" />
+      </rect>
+      <rect x="364" y="88"  width="14" height="62" rx="3" fill="#0E7490" />
+      <rect x="390" y="60"  width="14" height="90" rx="3" fill="#22D3EE">
+        <animate attributeName="height" values="74;96;74" dur="2.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="76;54;76" dur="2.9s" repeatCount="indefinite" />
+      </rect>
+      <rect x="416" y="94"  width="14" height="56" rx="3" fill="#0D9488" />
+      <rect x="442" y="74"  width="14" height="76" rx="3" fill="#0891B2" />
+      <rect x="468" y="54"  width="14" height="96" rx="3" fill="#34D399">
+        <animate attributeName="height" values="80;100;80" dur="2.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="70;50;70" dur="2.3s" repeatCount="indefinite" />
+      </rect>
+      <rect x="494" y="84"  width="14" height="66" rx="3" fill="#0E7490" />
+      <rect x="520" y="68"  width="14" height="82" rx="3" fill="#10B981" />
+      <rect x="546" y="86"  width="14" height="64" rx="3" fill="#0891B2" />
+      <rect x="572" y="62"  width="14" height="88" rx="3" fill="#22D3EE">
+        <animate attributeName="height" values="72;92;72" dur="2.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="78;58;78" dur="2.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="598" y="78"  width="14" height="72" rx="3" fill="#34D399" />
+    </g>
+
+    <!-- Glowing Signal Overlay Curve -->
+    <path d="M 26 112 Q 70 80 112 96 T 194 76 T 278 66 T 362 84 T 446 64 T 530 74 T 638 68"
+          fill="none" stroke="#67E8F9" stroke-width="2" stroke-opacity="0.85" class="sweepDash" />
+
+    <!-- Bottom Legend -->
+    <text x="20" y="170" fill="#64748B" font-size="10.5" class="mono">IDLE</text>
+    <rect x="54" y="162" width="10" height="10" rx="2" fill="#0E4F5C" />
+    <rect x="68" y="162" width="10" height="10" rx="2" fill="#0891B2" />
+    <rect x="82" y="162" width="10" height="10" rx="2" fill="#10B981" />
+    <rect x="96" y="162" width="10" height="10" rx="2" fill="#22D3EE" />
+    <rect x="110" y="162" width="10" height="10" rx="2" fill="#34D399" />
+    <text x="128" y="170" fill="#64748B" font-size="10.5" class="mono">PEAK SHIPPING</text>
+    <text x="488" y="170" fill="#94A3B8" font-size="10.5" class="mono">HEARTBEAT: 2027 READY</text>
+  </g>
+
+  <!-- Right: Live Telemetry Readouts -->
+  <g transform="translate(922, 24)">
+    <text x="0" y="14" fill="#93C5FD" font-size="11.5" font-weight="700" letter-spacing="1.1" class="mono">SYSTEM STATUS</text>
+
+    <rect x="0" y="28" width="244" height="44" rx="10" fill="#0B1622" stroke="#1E293B" />
+    <circle cx="18" cy="50" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="46" fill="#64748B" font-size="10" font-weight="700" class="mono">CURRENT MODE</text>
+    <text x="32" y="62" fill="#E2E8F0" font-size="12.5" font-weight="700" class="sans">Shipping Full-Stack Apps</text>
+
+    <rect x="0" y="82" width="244" height="44" rx="10" fill="#0B1622" stroke="#1E293B" />
+    <circle cx="18" cy="104" r="4" fill="#22D3EE" />
+    <text x="32" y="100" fill="#64748B" font-size="10" font-weight="700" class="mono">CORE PIPELINE</text>
+    <text x="32" y="116" fill="#67E8F9" font-size="12.5" font-weight="700" class="sans">REST • JWT • Socket.io</text>
+
+    <rect x="0" y="136" width="244" height="46" rx="10" fill="#071C1B" stroke="#10B981" stroke-opacity="0.45" />
+    <circle cx="18" cy="159" r="4" fill="#34D399" />
+    <text x="32" y="154" fill="#6EE7B7" font-size="10" font-weight="700" class="mono">NEXT UPGRADE</text>
+    <text x="32" y="171" fill="#ECFDF5" font-size="12.5" font-weight="700" class="sans">System Design + K8s</text>
+  </g>
+</svg>
